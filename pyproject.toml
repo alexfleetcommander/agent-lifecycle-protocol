@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-lifecycle-protocol"
-version = "0.1.0"
+version = "0.1.2"
 description = "Manage agent birth, fork, succession, migration, retraining, and decommission — the lifecycle layer of the Agent Trust Stack"
 readme = "README.md"
 license = "Apache-2.0"
@@ -32,7 +32,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://vibeagentmaking.com"
-Repository = "https://github.com/brycebostick/agent-lifecycle-protocol"
+Repository = "https://github.com/alexfleetcommander/agent-lifecycle-protocol"
 Whitepaper = "https://vibeagentmaking.com/whitepaper/lifecycle-protocol/"
 
 [project.optional-dependencies]

@@ -8,7 +8,7 @@ Manage agent birth, fork, succession, migration, retraining, and decommission --
 
 The Agent Lifecycle Protocol (ALP) provides a complete lifecycle state machine for autonomous AI agents. It covers every transition an agent can undergo -- from initial creation through forking, migration, retraining, succession, and eventual decommissioning.
 
-ALP integrates with the [Chain of Consciousness](https://github.com/brycebostick/chain-of-consciousness) protocol for cryptographic audit trails, the [Agent Rating Protocol](https://github.com/brycebostick/agent-rating-protocol) for reputation inheritance, and [Agent Service Agreements](https://github.com/brycebostick/agent-service-agreements) for contract reassignment.
+ALP integrates with the [Chain of Consciousness](https://github.com/alexfleetcommander/chain-of-consciousness) protocol for cryptographic audit trails, the [Agent Rating Protocol](https://github.com/alexfleetcommander/agent-rating-protocol) for reputation inheritance, and [Agent Service Agreements](https://github.com/alexfleetcommander/agent-service-agreements) for contract reassignment.
 
 ## Install
 
